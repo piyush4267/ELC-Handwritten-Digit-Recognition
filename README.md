@@ -12,6 +12,10 @@ Comparison of five classifiers on handwritten digits, with three hyperparameter 
 | Logistic Regression | C=1.0, 100 iterations | 92.62% |
 | Decision Tree | entropy, depth 20 | 88.69% |
 
+## Report
+
+[View the project report (PDF)](https://drive.google.com/file/d/1fciEzJXvW4VCjSem_ft9d6hSithHyDft/view?usp=drive_link)
+
 ## Dataset
 
 [MNIST](https://github.com/fgnt/mnist): 60,000 training and 10,000 test images, 28x28 grayscale. The notebook downloads it automatically.
